@@ -1,0 +1,7 @@
+Artificial Intelligence (AI): AI enables machines to think, learn, and perform tasks that typically require human intelligence.
+
+Machine Learning (ML): ML is a subset of AI that enables computers to learn from data, identify patterns, and make predictions without explicit programming.
+
+Deep Learning (DL): Deep Learning is a subset of Machine Learning that uses artificial neural networks to learn from large amounts of data and perform complex tasks.
+
+Cyanide: Cyanide is a poisonous chemical substance that can affect the body's vital functions and is found in certain industrial chemicals and naturally occurring compounds.
